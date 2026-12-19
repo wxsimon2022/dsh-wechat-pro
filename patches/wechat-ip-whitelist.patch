@@ -1,0 +1,10 @@
+--- a/src/client.ts
++++ b/src/client.ts
+@@ -142,6 +142,7 @@
+               duplicate && h('span', { role: 'alert', style: hint }, '公众号名称已存在，请填写不同的名称。'),
+               field('appid', 'AppID', '公众号开发者 ID'),
+               field('secret', 'AppSecret', edit ? '已配置，留空保留原密钥' : '公众号开发者密钥'),
++              h('p', { style: hint }, h('strong', null, 'IP 白名单提醒：'), '测试连接前，请在微信公众平台将运行 DSH 的本机公网出口 IP 加入公众号的 IP 白名单。公网出口 IP 变化后，请及时更新白名单。'),
+               h('div', { style: { ...row, borderTop: line, paddingTop: 16 } },
+                 !selected?.source && button('save', '保存账号', duplicate || !credentials || !form.name.trim()),
+                 button('test', '测试连接', !credentials),

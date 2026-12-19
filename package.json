@@ -1,6 +1,6 @@
 {
   "name": "dsh-wechat-pro",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "WeChat plugin scaffold for DeepSeek Harness",
   "type": "module",
   "main": "./lib/index.js",
