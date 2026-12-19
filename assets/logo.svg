@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">DSH WeChat Pro</title>
+  <path fill="#00AC68" d="M53 13h22a47 47 0 0 1 0 94H53q-7 0-14-2-10 7-19 9c-4 1-6-2-4-6l6-13A47 47 0 0 1 53 13Z"/>
+  <path d="m32 45 22 15-22 15" fill="none" stroke="white" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="white">
+    <circle cx="73" cy="60" r="7"/>
+    <circle cx="95" cy="60" r="7"/>
+  </g>
+</svg>
